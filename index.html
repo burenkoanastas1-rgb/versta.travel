@@ -159,7 +159,7 @@ body{margin:0;background:#F3F2E7;color:#1A2B20;font-family:'Onest',Arial,sans-se
 
 html{scroll-behavior:smooth;background:#F3F2E7}
 img:not([src]){visibility:hidden}
-.desk{width:1440px;margin:0 auto;display:block}
+.desk{width:var(--dw,1440px);margin:0 auto;display:block}.desk>.dw{width:var(--dw,1440px)}
 .mob-wrap{display:none;width:390px;margin:0 auto}
 @media (max-width:899px){.desk{display:none}.mob-wrap{display:block}}
 /* ---- анімації ---- */
@@ -232,7 +232,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,l
 </head>
 <body>
 <div class="desk">
-<div style="width:1440px">
+<div class="dw">
 
 <header id="hero" style="position:relative;height:820px;overflow:hidden;background:#17301F">
  <img src="assets/img/hero-bg.webp" width="1350" height="768" decoding="async" fetchpriority="high" alt="Мандрівник на скелі над хмарами в Карпатах" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;border-radius:0">
@@ -281,7 +281,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,l
    <h2 style="font-size:56px">Від заявки<br>до виїзду</h2>
    <p style="margin:26px auto 0;max-width:560px">Чотири прості кроки. Ви не залишаєтесь наодинці з організацією: на кожному етапі поруч автор туру.</p>
   </div>
-  <div style="display:flex;gap:24px;align-items:flex-end;justify-content:center;margin-top:64px;position:relative;z-index:0"><img src="assets/img/mountains-bg.webp" width="2172" height="724" loading="lazy" decoding="async" alt="" aria-hidden="true" style="position:absolute;left:50%;margin-left:-720px;top:-196px;width:1440px;height:480px;max-width:none;border-radius:0;z-index:-1;pointer-events:none">
+  <div style="display:flex;gap:24px;align-items:flex-end;justify-content:center;margin-top:64px;position:relative;z-index:0"><img src="assets/img/mountains-bg.webp" width="2172" height="724" loading="lazy" decoding="async" alt="" aria-hidden="true" style="position:absolute;left:50%;margin-left:calc(var(--dw,1440px)/-2);top:-196px;width:var(--dw,1440px);height:480px;max-width:none;object-fit:cover;object-position:50% 0;border-radius:0;z-index:-1;pointer-events:none">
    <div style="width:272px;flex:none">
     <img src="assets/img/step-route-map.webp" width="640" height="800" loading="lazy" decoding="async" alt="Карта маршруту на дерев’яному столі" style="display:block;width:100%;height:340px;object-fit:cover">
     <div style="height:130px;box-sizing:border-box;padding:20px 0 0">
